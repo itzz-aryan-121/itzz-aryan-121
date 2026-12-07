@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:0f0c29,70:302b63,100:00f7ff&height=260&section=header&text=ARYAN%20TOMAR&fontSize=80&fontColor=00f7ff&animation=twinkling&stroke=00f7ff&strokeWidth=1&desc=AI%20Engineer%20%E2%9C%A6%20Full%20Stack%20Architect%20%E2%9C%A6%20Builder%20of%20Intelligent%20Systems&descSize=18&descAlignY=72&fontAlignY=42" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:0f0c29,70:302b63,100:00f7ff&height=260&section=header&text=ARYAN%20TOMAR&fontSize=80&fontColor=00f7ff&animation=twinkling&stroke=00f7ff&strokeWidth=1&desc=Full%20Stack%20Developer%20%E2%9C%A6%20Builder%20of%20Intelligent%20Systems&descSize=18&descAlignY=72&fontAlignY=42" width="100%"/>
 
 <a href="https://github.com/itzz-aryan-121"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=600&color=00F7FF&center=true&vCenter=true&multiline=false&width=850&height=50&lines=%3E+initializing+neural_core.exe+...;%3E+loading+LLM+agents+%E2%9C%93;%3E+wiring+RAG+pipelines+%2B+vector+memory+%E2%9C%93;%3E+rendering+3D+WebGL+universes+%E2%9C%93;%3E+shipping+AI+products+to+production+%F0%9F%9A%80;%3E+status%3A+ONLINE+%E2%80%94+let's+build+the+future" alt="Typing SVG" /></a>
 
@@ -23,7 +23,7 @@
 class AryanTomar(Engineer):
     """Turning caffeine into intelligent software."""
 
-    role       = "AI Engineer // Full Stack Architect"
+    role       = "Full Stack Developer"
     location   = "India 🇮🇳"
     building   = ["LLM agents", "RAG systems", "AI SaaS",
                   "3D WebGL experiences", "Real-time analytics"]
